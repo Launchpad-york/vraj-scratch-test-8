@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prime Video — Streaming Demo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true"></div>
+
+    <header class="nav">
+      <div class="nav__inner">
+        <a class="brand" href="#">
+          <span class="brand__prime">prime</span>
+          <span class="brand__video">video</span>
+        </a>
+        <nav class="nav__links" aria-label="Primary">
+          <a href="#home">Home</a>
+          <a href="#movies">Movies</a>
+          <a href="#shows">TV Shows</a>
+          <a href="#kids">Kids</a>
+        </nav>
+        <div class="nav__actions">
+          <button type="button" class="btn btn--ghost" data-search>Search</button>
+          <button type="button" class="btn btn--solid">Sign in</button>
+        </div>
+        <button
+          class="nav__menu"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          data-menu
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero__media">
+          <div class="hero__gradient"></div>
+          <div class="hero__glow"></div>
+        </div>
+        <div class="hero__content">
+          <p class="hero__eyebrow">Included with your membership</p>
+          <h1 class="hero__title">
+            Stories that stay with you.
+            <span class="hero__title-accent">Any screen. Any night.</span>
+          </h1>
+          <p class="hero__lede">
+            Stream originals, blockbusters, and sports in one place. Pick up
+            where you left off, with recommendations tuned to how you watch.
+          </p>
+          <div class="hero__ctas">
+            <button type="button" class="btn btn--primary">Start watching</button>
+            <button type="button" class="btn btn--outline">Explore plans</button>
+          </div>
+          <div class="hero__meta">
+            <span class="pill">4K Ultra HD</span>
+            <span class="pill">HDR</span>
+            <span class="pill">Profiles &amp; parental controls</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="bands">
+        <div class="band band--spotlight" id="movies">
+          <div class="band__head">
+            <h2>Spotlight picks</h2>
+            <p>Hand-picked titles to start your weekend.</p>
+          </div>
+          <div class="row" data-row>
+            <button type="button" class="row__chev row__chev--prev" aria-label="Scroll left" data-prev></button>
+            <div class="row__track" data-track>
+              <!-- cards injected by JS for variety -->
+            </div>
+            <button type="button" class="row__chev row__chev--next" aria-label="Scroll right" data-next></button>
+          </div>
+        </div>
+
+        <div class="band" id="shows">
+          <div class="band__head">
+            <h2>Binge-ready series</h2>
+            <p>Episodes that reward the “just one more” impulse.</p>
+          </div>
+          <div class="row" data-row>
+            <button type="button" class="row__chev row__chev--prev" aria-label="Scroll left" data-prev></button>
+            <div class="row__track" data-track></div>
+            <button type="button" class="row__chev row__chev--next" aria-label="Scroll right" data-next></button>
+          </div>
+        </div>
+
+        <div class="band band--tall" id="kids">
+          <div class="band__head">
+            <h2>Family night, sorted</h2>
+            <p>Kids profiles, gentle queues, and calm defaults.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <div class="feature-card__icon">◎</div>
+              <h3>Watch anywhere</h3>
+              <p>Laptop, phone, tablet, or the big screen—your library follows you.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-card__icon">⇄</div>
+              <h3>Pick up instantly</h3>
+              <p>Resume on any device with synchronized progress.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-card__icon">✦</div>
+              <h3>Made for nights in</h3>
+              <p>Curated rows that feel personal without the noise.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-strip">
+        <div class="cta-strip__inner">
+          <div>
+            <h2>Ready when you are</h2>
+            <p>Join in seconds. Cancel anytime—no hidden reruns.</p>
+          </div>
+          <button type="button" class="btn btn--primary btn--lg">Get started</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer__note">
+        Demo landing page inspired by streaming service UX—not affiliated with Amazon or Prime Video.
+      </p>
+      <div class="footer__links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">Help</a>
+      </div>
+      <p class="footer__copy">© <span data-year></span> Demo project</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
